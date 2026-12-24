@@ -1,0 +1,2 @@
+set -eo pipefail
+python film7.py $1 $2 2>log$1 | ffmpeg -v error -y -f rawvideo -s 1280x720 -pix_fmt bgr24 -r 24 -i - -c:v libx264 -crf 14 -preset veryfast -threads 3 -pix_fmt yuv420p part$1.mp4

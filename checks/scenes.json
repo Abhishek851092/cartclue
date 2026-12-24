@@ -1,0 +1,112 @@
+[
+  {
+    "file": "Face-01.blend",
+    "camera": "Camera",
+    "engine": "CYCLES",
+    "size": [
+      1280,
+      720
+    ],
+    "objects": 44,
+    "unpacked": []
+  },
+  {
+    "file": "Face-02.blend",
+    "camera": "Camera",
+    "engine": "CYCLES",
+    "size": [
+      1280,
+      720
+    ],
+    "objects": 44,
+    "unpacked": []
+  },
+  {
+    "file": "Face-03.blend",
+    "camera": "Camera",
+    "engine": "CYCLES",
+    "size": [
+      1280,
+      720
+    ],
+    "objects": 44,
+    "unpacked": []
+  },
+  {
+    "file": "Mask-01.blend",
+    "camera": "Camera",
+    "engine": "CYCLES",
+    "size": [
+      1280,
+      720
+    ],
+    "objects": 137,
+    "unpacked": []
+  },
+  {
+    "file": "Mask-02.blend",
+    "camera": "Camera",
+    "engine": "CYCLES",
+    "size": [
+      1280,
+      720
+    ],
+    "objects": 137,
+    "unpacked": []
+  },
+  {
+    "file": "Mask-03.blend",
+    "camera": "Camera",
+    "engine": "CYCLES",
+    "size": [
+      1280,
+      720
+    ],
+    "objects": 137,
+    "unpacked": []
+  },
+  {
+    "file": "V9-01.blend",
+    "camera": "Camera",
+    "engine": "CYCLES",
+    "size": [
+      1280,
+      720
+    ],
+    "objects": 137,
+    "unpacked": []
+  },
+  {
+    "file": "V9-02.blend",
+    "camera": "Camera",
+    "engine": "CYCLES",
+    "size": [
+      1280,
+      720
+    ],
+    "objects": 137,
+    "unpacked": []
+  },
+  {
+    "file": "V9-03.blend",
+    "camera": "Camera",
+    "engine": "CYCLES",
+    "size": [
+      1280,
+      720
+    ],
+    "objects": 137,
+    "unpacked": []
+  },
+  {
+    "file": "V9-04.blend",
+    "camera": "Camera",
+    "engine": "CYCLES",
+    "size": [
+      1280,
+      720
+    ],
+    "objects": 139,
+    "unpacked": []
+  }
+]

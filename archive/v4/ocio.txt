@@ -1,0 +1,9 @@
+import PyOpenColorIO as o
+config=o.Config.CreateFromFile('/usr/share/blender/datafiles/colormanagement/config.ocio')
+proc=config.getProcessor(o.DisplayViewTransform(src='Linear Rec.709',display='sRGB',view='AgX')).getDefaultCPUProcessor()
+dec=np.arange(256,dtype='f')/255
+dec=dec**2.12*(1.03+2.8*dec**4)
+def grade_ocio(img):
+ rgb=np.ascontiguousarray(dec[img[:,:,::-1]])
+ proc.applyRGB(rgb)
+ return cv2.LUT(cv2.convertScaleAbs(rgb,alpha=263,beta=-3)[:,:,::-1],lut)

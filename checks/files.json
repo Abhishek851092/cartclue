@@ -1,0 +1,798 @@
+{
+ "private/MB-Lab-LICENSE.txt": [
+  3519,
+  "021a9f55e1d9938486e39c566445c4363c40366ac2aa47d81738f22126e16cf9"
+ ],
+ "private/data9.npz": [
+  1051534,
+  "4e028d6645295f98a226ac57e4338aa1cb09575ed3089129784fb4f0bcb05a89"
+ ],
+ "private/film/amb/berlin/irradiance.hdr": [
+  213903,
+  "cb58748b3ed155e9298531ffcc24bb83429ed07f5b5665d747de24f0a5cb1b8b"
+ ],
+ "private/film/amb/night/irradiance.hdr": [
+  251413,
+  "1d11b8f0f1f5e165125ef730914c19ef3f1a5c6176548ee1131830d88aa12c0d"
+ ],
+ "private/film/asphalt_02Diffuse.jpg": [
+  731707,
+  "1aa5ce99f58a625c71d48cfc3e68b65ca85ccb00f39e045c0a928608a0ea25ed"
+ ],
+ "private/film/asphalt_02nor_gl.jpg": [
+  1240122,
+  "42a1c381b53204e83a982db2864479a30bc127bbdeebb1006f8ee51bff099df3"
+ ],
+ "private/film/blue_plaster_weatheredDiffuse.jpg": [
+  710236,
+  "76a149dc21c5e53db9a61e7d65e9398fbaa217f9e75b4206695e32a05dc1e2d3"
+ ],
+ "private/film/blue_plaster_weatherednor_gl.jpg": [
+  676587,
+  "f329329b56dfeefee707cf04602148ba799ea4a97f32e3c38edf9f60185471f8"
+ ],
+ "private/film/city.hdr": [
+  93252378,
+  "58bf23ccd1145e96b0f3ace2bebc6fccabcd3227b65b6b382a0c89791ee03b14"
+ ],
+ "private/film/dark_brick_wallDiffuse.jpg": [
+  917619,
+  "5ec2718d497fadae9492d0b6977a1de3f0867c9ccbf65a835f9bbe48d632a228"
+ ],
+ "private/film/dark_brick_wallnor_gl.jpg": [
+  1327208,
+  "89b4b43655f87ca41734021986ff6261b41e624108eeb17ac24ea67593cb5858"
+ ],
+ "private/film/dark_woodDiffuse.jpg": [
+  754754,
+  "d68da31655bf47024af893156a6a01a6c95bb60f55d97e2dc9bdd47be320e5b5"
+ ],
+ "private/film/dark_wooden_planksDiffuse.jpg": [
+  701221,
+  "e8216baa6b2d701b5523fcb904d45570acf7b96d160ef815e96e2dbfa82bdd9b"
+ ],
+ "private/film/dark_wooden_planksnor_gl.jpg": [
+  658444,
+  "87a7b26bc674477865d4589c6589200bfa649a6461422bf56f5600c05a470206"
+ ],
+ "private/film/dark_woodnor_gl.jpg": [
+  344338,
+  "c42541f1bda0a14b39f120c24407eeba699af8ac85b371c7cef98ffd7d7b13bf"
+ ],
+ "private/film/denim_fabricDiffuse.jpg": [
+  886486,
+  "d6d0254e2c90768482b0be8cfdc16e18117acc92bad00d406fd4b9be24facdec"
+ ],
+ "private/film/denim_fabricnor_gl.jpg": [
+  474669,
+  "de0e9c5ed5cce7dacd50a67be16c6d8b8dc036907638e3702729c2f60296094e"
+ ],
+ "private/film/fabric_leather_01Diffuse.jpg": [
+  510537,
+  "19d8935e5f9ece35b422290b1a0333cc438fabab88990d8217ee37408bc33c64"
+ ],
+ "private/film/fabric_leather_01nor_gl.jpg": [
+  679548,
+  "a6ce4658c551d6c1576b9e0253791322ac02fc1ccf5c836d7e7e8d168ea30e51"
+ ],
+ "private/film/face.jpg": [
+  148269,
+  "e976d73b31407f8d0967412bf468019ed26a5d5a32cf5811aabff7e816458a65"
+ ],
+ "private/film/grey_plasterDiffuse.jpg": [
+  704079,
+  "dcf34c5f3801cc43189f0edae3c430b602c827956e9d6ce4b89a85e53e952da9"
+ ],
+ "private/film/grey_plasternor_gl.jpg": [
+  355288,
+  "85fe18209cb354b582003892898ee0cd6fe6b853644e01983718fc011140c0c2"
+ ],
+ "private/film/ground.ts": [
+  4790,
+  "c9709e56544e82ea260cce7e38a8b8cd046c00de5bd0d8114ae85b538c25c80b"
+ ],
+ "private/film/head.glb": [
+  404976,
+  "402b8a8ac9f03232e6d64b5962929703a069daf99d3c49ac8eb0e48bedc9c576"
+ ],
+ "private/film/ibl/berlin/m0.hdr": [
+  395427,
+  "2d7d0316107f159e801695420fc8e4502a2387b9b20bd1419623ef5bcf4d6274"
+ ],
+ "private/film/ibl/berlin/m1.hdr": [
+  86958,
+  "3e2624455526df07432cc1a83b4b9e8a143988afc5f440f0a6902bde8b610d5f"
+ ],
+ "private/film/ibl/berlin/m2.hdr": [
+  22474,
+  "f8e19e6ded360308a5d3d8459488dc0658bcb51ebbced5a3efb608a9f5aeeccc"
+ ],
+ "private/film/ibl/berlin/m3.hdr": [
+  6068,
+  "8bc7903de8138a31b7b92d55132114f105b21c5fa70717f7bf472eb0b233ba54"
+ ],
+ "private/film/ibl/berlin/m4.hdr": [
+  1765,
+  "c0958b163aa47c7f15e342cf1c459d117cca4f0e28c9ee23b154cc86696f918f"
+ ],
+ "private/film/ibl/night/m0.hdr": [
+  424765,
+  "7647be5df7e130d250eb03cbdc50d5753f02e7cd7c3ec1d585639051e0b2ae55"
+ ],
+ "private/film/ibl/night/m1.hdr": [
+  95984,
+  "09938ce1645f530b7804237f68e27cbad4e855b2f40793ed426fa65d3fe9a037"
+ ],
+ "private/film/ibl/night/m2.hdr": [
+  23590,
+  "b62fb3552c19f9b998cf125401ec362247b64aca79c2a66fa19592261e55d5bc"
+ ],
+ "private/film/ibl/night/m3.hdr": [
+  6230,
+  "69a2ba70c9a9e8ba845f022421bc002f1c980c5485c89e0e169a393dd1f6f1f3"
+ ],
+ "private/film/ibl/night/m4.hdr": [
+  1856,
+  "1995ecd28b2ae929f2b3b06b24861a736ea2bc0f69f4b944fe975c420de588c5"
+ ],
+ "private/film/industrial_wall_lamp/industrial_wall_lamp.bin": [
+  141492,
+  "d0a6a08b5e2e83ff8d6eb61bb5daa74654b4ff8d9c634348c87f83dbda4837a2"
+ ],
+ "private/film/industrial_wall_lamp/industrial_wall_lamp.gltf": [
+  5800,
+  "5a2c0d8bdb52fe168727f4200818ac0c2adbded32f0b9dc09cfe224249f9e266"
+ ],
+ "private/film/industrial_wall_lamp/textures/industrial_wall_lamp_arm_1k.jpg": [
+  753080,
+  "70adef2921bfcf985f951f9f85fca8dbfb63dc84535613c3872684fea65ab025"
+ ],
+ "private/film/industrial_wall_lamp/textures/industrial_wall_lamp_diff_1k.jpg": [
+  669629,
+  "e0f824b7e639fceb7ca5b7b7f67a8168bc53db184b818770126167d16d424b2e"
+ ],
+ "private/film/industrial_wall_lamp/textures/industrial_wall_lamp_emissive_1k.jpg": [
+  62349,
+  "cf80eeeb6fec87499fb8444f554eae62e471ad79f8906d6fd693d7fde53b012f"
+ ],
+ "private/film/industrial_wall_lamp/textures/industrial_wall_lamp_glass_arm_1k.jpg": [
+  570850,
+  "a3ba7f76ff395ada04a804b94f4f2f506bc994336189916d2a414173e2360069"
+ ],
+ "private/film/industrial_wall_lamp/textures/industrial_wall_lamp_glass_diff_1k.jpg": [
+  316099,
+  "215457a5d41ae5d999e94f4ea0f424ff769940e71e1449ce712f35687e33af67"
+ ],
+ "private/film/industrial_wall_lamp/textures/industrial_wall_lamp_glass_nor_gl_1k.jpg": [
+  585913,
+  "73ce4f34d90aee29db9a5e301934c0642bf89136353d7e400f63db1c2f99f345"
+ ],
+ "private/film/industrial_wall_lamp/textures/industrial_wall_lamp_nor_gl_1k.jpg": [
+  673018,
+  "427bafa2f14d9f81a5949507d5d6915bfb4b70a8e5e5076a3a18c7de49b3d78b"
+ ],
+ "private/film/normal.jpg": [
+  146793,
+  "36925e51ad9b324b94e8faf4692da1b4132809f2762bb8d5bd549ffd215d4ca6"
+ ],
+ "private/film/potted_plant_02/potted_plant_02.bin": [
+  1852244,
+  "9c9812482c78a59789ed32fa842b4cbd9365e09c900c31ebb998e5efe627fe97"
+ ],
+ "private/film/potted_plant_02/potted_plant_02.gltf": [
+  6653,
+  "c533dcce0d1aa4379eb7db04601a04983f8df2422b28578de922655a416e64a9"
+ ],
+ "private/film/potted_plant_02/textures/potted_plant_02_leaves_diff_1k.jpg": [
+  167700,
+  "3643dce6e6c0a9f40129bd837ec1a11802e8f43ea43cb29e58219d82e0ac632b"
+ ],
+ "private/film/potted_plant_02/textures/potted_plant_02_leaves_nor_gl_1k.jpg": [
+  127232,
+  "e0fe090ff7a511729c9bbe59df7288b400430fdab178529443dec75e0f06007d"
+ ],
+ "private/film/potted_plant_02/textures/potted_plant_02_leaves_rough_1k.jpg": [
+  102396,
+  "ac8959f70c0e91e77f3cd6fd3f73578b8aed64ac6c33fc34ac027a4e88276960"
+ ],
+ "private/film/potted_plant_02/textures/potted_plant_02_pot_diff_1k.jpg": [
+  155244,
+  "684949bf24821d7e951d46915366b5a388d2e4ccaaa9d5284e718c83604705e9"
+ ],
+ "private/film/potted_plant_02/textures/potted_plant_02_pot_nor_gl_1k.jpg": [
+  108343,
+  "981a68721c8b7b9ac26b96d0210334599d5e8f529362f505082c071a0a58e86c"
+ ],
+ "private/film/potted_plant_02/textures/potted_plant_02_pot_rough_1k.jpg": [
+  114886,
+  "4e92ad8ee0f098050785d9a025e2c5a7d55bc7a7f7e1916cc7627fc7824a938f"
+ ],
+ "private/film/right.glb": [
+  94004,
+  "291790c14f7f88a7f9bd35330c47392ed8e8d395ae6728f4bb7089f1bc1f2b96"
+ ],
+ "private/film/vintage_cabinet_01/textures/vintage_cabinet_01_a_arm_1k.jpg": [
+  157915,
+  "0f5970977780b6dbb202f1371777b7b616dee9da7e01760eee306c2202ffeb17"
+ ],
+ "private/film/vintage_cabinet_01/textures/vintage_cabinet_01_a_diff_1k.jpg": [
+  119782,
+  "06453bb3e2811147a7558914437c20042f3f5c21b9c4f1d3488bdfe94f25f03f"
+ ],
+ "private/film/vintage_cabinet_01/textures/vintage_cabinet_01_a_nor_gl_1k.jpg": [
+  109236,
+  "08d64582202f32c8f2250ee2061dc870678ac694206f9b4edf2acd11e33323a4"
+ ],
+ "private/film/vintage_cabinet_01/textures/vintage_cabinet_01_a_rough_1k.jpg": [
+  133697,
+  "a641d1ac6b43ca25eb1b26e631057b79c3f2ab1b39a3460a5894b5c3dd22b420"
+ ],
+ "private/film/vintage_cabinet_01/textures/vintage_cabinet_01_b_diff_1k.jpg": [
+  124307,
+  "81967dbb387b205b2aa6f253165c8c44f60cdf5e57d9ceebf230fef21569b33a"
+ ],
+ "private/film/vintage_cabinet_01/textures/vintage_cabinet_01_b_nor_gl_1k.jpg": [
+  52162,
+  "c9580fbf1f69d7bc23817216e2954c713c87aceb5c4f04b9b1a5233c2cf2ce7b"
+ ],
+ "private/film/vintage_cabinet_01/textures/vintage_cabinet_01_b_rough_1k.jpg": [
+  155539,
+  "1f11ec7fdea1b6a9ce7ea8a3d2110f944860aeb72dce4d017b8d2880582dfb20"
+ ],
+ "private/film/vintage_cabinet_01/vintage_cabinet_01.bin": [
+  1995776,
+  "407c58be2c5efb1d41d549fcff6a57d18d025033803dcb241e57349dd65bcf60"
+ ],
+ "private/film/vintage_cabinet_01/vintage_cabinet_01.gltf": [
+  22562,
+  "ce66c642cb13ba11bf7cde72bb58ad465dce1909dbef8a22dd55b28d857c1848"
+ ],
+ "private/film/vintage_oil_lamp/textures/vintage_oil_lamp_arm_1k.jpg": [
+  655961,
+  "004b7b6238632e4fc9e2ad7e76529caa292cfd96f5a42d6564531207f25c3e92"
+ ],
+ "private/film/vintage_oil_lamp/textures/vintage_oil_lamp_diff_1k.jpg": [
+  536650,
+  "a96cc1383fb056618eca80a0cf4ae192286c8752f8e83cb52f9fec02ca94a471"
+ ],
+ "private/film/vintage_oil_lamp/textures/vintage_oil_lamp_flame_diff_1k.jpg": [
+  92425,
+  "827c6a4fa9274141636cee9415f416a32937f2f257901bbe8488b22b862509f1"
+ ],
+ "private/film/vintage_oil_lamp/textures/vintage_oil_lamp_glass_arm_1k.jpg": [
+  282607,
+  "0ef2b0eb2087895851be979afc5ccb2c11076f71bc667f9e586b7f8038efc158"
+ ],
+ "private/film/vintage_oil_lamp/textures/vintage_oil_lamp_glass_diff_1k.jpg": [
+  39058,
+  "dbe33017c012a00c74419bb8f05b16a2eeee5e06e2ceab49a80462d25c7a7c0a"
+ ],
+ "private/film/vintage_oil_lamp/textures/vintage_oil_lamp_glass_nor_gl_1k.jpg": [
+  42123,
+  "2752589c8f6c7724bf2aa5d097010bd9257fff8ca0f85add13ec2ac702909df0"
+ ],
+ "private/film/vintage_oil_lamp/textures/vintage_oil_lamp_nor_gl_1k.jpg": [
+  227296,
+  "54db7efff64c4117782e25851544a0eb4881e5e28a13a06917a16d15ce26b1db"
+ ],
+ "private/film/vintage_oil_lamp/vintage_oil_lamp.bin": [
+  186096,
+  "4064065c8e288beaa58639c139c801db337bfc6183e73378a9177157f0587167"
+ ],
+ "private/film/vintage_oil_lamp/vintage_oil_lamp.gltf": [
+  7786,
+  "ae570b98ea30b0337f62d8e7f551c03a05de00b238f3fac8f1ca5a1f1dbd1add"
+ ],
+ "private/film/vintage_radio_transceiver/textures/vintage_radio_transceiver_accessories_arm_1k.jpg": [
+  932225,
+  "c3aa2b5f4bfe0fbc7409556b400b2159edb14d6b77cd14e501c6b875144db362"
+ ],
+ "private/film/vintage_radio_transceiver/textures/vintage_radio_transceiver_accessories_diff_1k.jpg": [
+  739039,
+  "54b544c6fd2e478ae75e1e5ac0361d95c423b6be393819e6df8965e119d53c3a"
+ ],
+ "private/film/vintage_radio_transceiver/textures/vintage_radio_transceiver_accessories_nor_gl_1k.jpg": [
+  591038,
+  "0d64ee0718c78f49ad5ef9a13c4eddb92afa9a9dd0f52da1c5bd5778e1367d6b"
+ ],
+ "private/film/vintage_radio_transceiver/textures/vintage_radio_transceiver_arm_1k.jpg": [
+  943816,
+  "86e404440f9ccea0d6d554810bb5d98d4d7c6052271a97c82180238f1d0b6450"
+ ],
+ "private/film/vintage_radio_transceiver/textures/vintage_radio_transceiver_diff_1k.jpg": [
+  754292,
+  "a730d1fa041bdead966ed04d501638de839ebde0163a64becac2132d9268bfe6"
+ ],
+ "private/film/vintage_radio_transceiver/textures/vintage_radio_transceiver_nor_gl_1k.jpg": [
+  575198,
+  "2f8136500d3a82cdab92efb12f6871656b4f6f920aa85f639156ba22c97b2ce4"
+ ],
+ "private/film/vintage_radio_transceiver/vintage_radio_transceiver.bin": [
+  1740024,
+  "392976de8f78517141a42c8a4685463c8db508d3ce4ac04e7235d6a5374c0de1"
+ ],
+ "private/film/vintage_radio_transceiver/vintage_radio_transceiver.gltf": [
+  25848,
+  "556b668305968576b00d9f809070cb6b193b62d30c39e46b8c05cc34911757c3"
+ ],
+ "private/film/webxr-license.txt": [
+  1094,
+  "0ef0c87e8ffdd0681f332dc3b39f284dee2166d1f853fabc3853884fe81a6f30"
+ ],
+ "private/film/wooden_bookshelf_worn/textures/wooden_bookshelf_worn_arm_1k.jpg": [
+  713979,
+  "41b3aca38fb55cb300d971016a597c80425da3744a6d33d82fe78f9dbe609eaa"
+ ],
+ "private/film/wooden_bookshelf_worn/textures/wooden_bookshelf_worn_diff_1k.jpg": [
+  799126,
+  "970f60178decadd0d8fb1e5872f718350a49b027fd69469210c41ead350cba56"
+ ],
+ "private/film/wooden_bookshelf_worn/textures/wooden_bookshelf_worn_nor_gl_1k.jpg": [
+  993276,
+  "90ffb1b3f7bb638d5a7e1a2b244a260d623e314a6010a6b8c23c57203e510ac9"
+ ],
+ "private/film/wooden_bookshelf_worn/wooden_bookshelf_worn.bin": [
+  267964,
+  "170758113b50132380ab46943f6eab18f2714460dead065aae37241a94abf0f9"
+ ],
+ "private/film/wooden_bookshelf_worn/wooden_bookshelf_worn.gltf": [
+  2849,
+  "a1c5b3f1e71ae0b5eb73047e8097bceaa5f17e5d2d0d7ae1b8053d5ec0878fc6"
+ ],
+ "private/iris_bump.png": [
+  301734,
+  "a601a6f97e2c1365bab2ebb4f4a2fbc3ae312459e0d2c9af778b9202972edc09"
+ ],
+ "private/iris_color.png": [
+  499171,
+  "a234d48a54b1276cf5008f49b93e48cbe9fe1c9a11046143d86ac53a00383abb"
+ ],
+ "private/masters/Last-Human-3D-V6.mp4": [
+  35649573,
+  "ef70211b97ea389269a53bcbc1f760f1bb7883696014af88b3a312c12454d720"
+ ],
+ "private/masters/Last-Human-on-Earth-60s.mp4": [
+  113799254,
+  "bf86863f808a7adf52e4c7ad102f7aa4fa9d50065b0b057cc57ff61089852614"
+ ],
+ "private/rough.npy": [
+  262272,
+  "d971525fb263caaf2f7fea1d21bf5c93b59021c6292695de6496b9d5d53c5ccf"
+ ],
+ "private/scenes/Face-01.blend": [
+  1820828,
+  "57782df32741220708f35bf0e5c1a1a1d36f345a0ff09b906a9dc37218c931d6"
+ ],
+ "private/scenes/Face-02.blend": [
+  1827504,
+  "1d3303c1bfd5b90ca9eddf73a88962f193ce5bf88dad0c6f645ac1cb38d4c12e"
+ ],
+ "private/scenes/Face-03.blend": [
+  1824731,
+  "fdbe362e80a38d59be3a7a2d29125d256dbf8894ae7ed042e76c9817c8253b3c"
+ ],
+ "private/scenes/Mask-01.blend": [
+  3518764,
+  "6c00a0365bf0c9347361f2f210a48858156d714db3d6c09b2a391dd93de15aad"
+ ],
+ "private/scenes/Mask-02.blend": [
+  3521329,
+  "11c21db3e0ba4a97f256156f7d90439e6b17826917ad0910ef25ed82e5b5dc6d"
+ ],
+ "private/scenes/Mask-03.blend": [
+  3517878,
+  "47c7be835b80e002dec82d486f27595211863c6794f2895ff72be8f05ebf54c5"
+ ],
+ "private/scenes/V9-01.blend": [
+  4879090,
+  "49b3fb92dab5d6cea006dd1735c1d2cd68d370600686de07b9d5d6d14ee4d992"
+ ],
+ "private/scenes/V9-02.blend": [
+  4887035,
+  "6f2bc298fdb2393f751791d4199bdbd77ce7838bcef280aa841d705e22b856c1"
+ ],
+ "private/scenes/V9-03.blend": [
+  4872376,
+  "0026abd124cb51ca2b72c77b5ec27a07022b26a7fda7daab5612c77eb8973395"
+ ],
+ "private/scenes/V9-04.blend": [
+  4872980,
+  "cc24b1e68151a6b0427fdef35dfa5d1fe3a799c38e4debbb575e765ee4358869"
+ ],
+ "private/sound.wav": [
+  11520044,
+  "d45d1b03e1cf6f288bf5c455b30115242d93579b590bf078c97afc267ff9e95f"
+ ],
+ "private/src.npz": [
+  796302,
+  "6993d031bea4cc238e2abbd4fc52ec2b23f485ffef15beac9c3a61f6b6aeb33e"
+ ],
+ "private/voices/lengths": [
+  280,
+  "96f9d70cd12496decc05a02b96d1cbbc70640410df6724b3389b36d0d0ad1014"
+ ],
+ "private/voices/v0.wav": [
+  162806,
+  "32ccbd2caaabaeb4b40add46e882208e5ebf5a6db40fff5216c262cea20f9704"
+ ],
+ "private/voices/v1.wav": [
+  268878,
+  "c725fde604970c86a5834f9cdbb95e791136abbdda51a8202006a1730d1b0c42"
+ ],
+ "private/voices/v10.wav": [
+  73394,
+  "9468c457df9226996281208bb3c908f92ef1a7ebae94725324c281e8ae6ffbfb"
+ ],
+ "private/voices/v11.wav": [
+  85934,
+  "9da995ab3459b8297d548f9ee263e0e4b8360d13c074c8ad50680e711ca69fa8"
+ ],
+ "private/voices/v12.wav": [
+  175914,
+  "5079b8b528503322cf35468a819a9f23d5dafff329337d2b575a784658c73244"
+ ],
+ "private/voices/v13.wav": [
+  124986,
+  "7c51e9494ccfd2218db5605ac26825da7d0bd73a5907d802c617f3b129797ca5"
+ ],
+ "private/voices/v14.wav": [
+  109982,
+  "68d31b358e2d3776a9e2c858d8ff96b58229238ab4fe5eebc196025abcddebb3"
+ ],
+ "private/voices/v2.wav": [
+  170062,
+  "55e222113c1a7a3d4a4cc395d1afa54dfa3f9546b14cc1b1c0f09147d94df9b7"
+ ],
+ "private/voices/v3.wav": [
+  83854,
+  "d4b75e3181f095839986bbe7bf170566d2639d188b8195f731128ac1e350b80f"
+ ],
+ "private/voices/v4.wav": [
+  155706,
+  "a62e881f204c41a4bd66b0fe986fe0a0e89a4b606c0bbf29a938dcd11f6a7ad4"
+ ],
+ "private/voices/v5.wav": [
+  147482,
+  "3480ac323e76eb80c154f2dbd0c165cffb5aa2e2734ed8b71058737dec71536d"
+ ],
+ "private/voices/v6.wav": [
+  131062,
+  "20c933964b86748475018178a5ff457b95ba6af50e5595d22e6245c49a56bcab"
+ ],
+ "private/voices/v7.wav": [
+  170042,
+  "cc08a0616ae044489b310d24cce7c5299cb654c4cddc52ebb4b200119a0b2b6d"
+ ],
+ "private/voices/v8.wav": [
+  215738,
+  "0bc2bcbe017f3f2b337e3d8d49d90b42a0630014bba6fd056cc8d91fef997f3d"
+ ],
+ "private/voices/v9.wav": [
+  132790,
+  "b051049581ae23374edace95dd01ed39f4db0570f138b054e3487dd1e67be345"
+ ],
+ "private/walk1.bvh": [
+  241649,
+  "f8d82ea6ed1aab0cb7d9ee680f476b65471e2322e1da84add8a8527a2cb0b9a2"
+ ],
+ "references/film/Last-Human-60s-Credits.txt": [
+  2822,
+  "443f62a020ec9d5e9fcaece074d1f683a2df8e3db47709d43517f5fadec063ac"
+ ],
+ "references/film/Last-Human-V6-Credits.txt": [
+  2733,
+  "c1db78ebe7f1a40888befb960afdfbdd22240e720bfa839beb631aeed5288e48"
+ ],
+ "references/film/story.jpg": [
+  98286,
+  "626aaa5785440fae5e81df2f31ca010ffde770819601a71801927485123e75ce"
+ ],
+ "references/v7/V7-Face-01.png": [
+  803657,
+  "9501095fe94213578ade09e0df29a03b4991aecaea8e766e7107f24875513226"
+ ],
+ "references/v7/V7-Face-02.png": [
+  738438,
+  "4dc8a6fd06d3313e9d0a353c24b603f1b8499ed5a8768f545abe1264778b49d5"
+ ],
+ "references/v7/V7-Face-03.png": [
+  893396,
+  "dafc993fa11cf48364c6220801c6dead02ad256a0e9375e99643ef2fc78ef8a9"
+ ],
+ "references/v7/V7-Face-Board.png": [
+  2283083,
+  "5d409485ac641e784dcc4e1e6dc5301b39a7331f048cebf4d5b9432a8082ff27"
+ ],
+ "references/v8/Mask-01.png": [
+  671379,
+  "c059c6b4293ad7e35faa270f32dda927ac67db16fadff9c82b15eb199b21a323"
+ ],
+ "references/v8/Mask-02.png": [
+  676945,
+  "7295cf024f4e7771ae6b6a71c5b9f9e78781e32f4a8331b26a1e12cd5b621b0a"
+ ],
+ "references/v8/Mask-03.png": [
+  986502,
+  "245889d8b701f3c0a2418f91e365fd3596d2be93ad56ade28bd85ac560cb4186"
+ ],
+ "references/v9/V9-01.png": [
+  711785,
+  "d99228aa96c77b6e888ecdd543637286e80e75a5ea319e33e4ddb66eed056c0e"
+ ],
+ "references/v9/V9-02.png": [
+  707089,
+  "c903cce9bd428ca09a4eb861fe55005652c22c6df0e78a159d111e9e72b188dc"
+ ],
+ "references/v9/V9-03.png": [
+  1025933,
+  "9feae72603badf2a7f6670bd9f52c36f59d03934d4e4878f8c20578c1d783343"
+ ],
+ "references/v9/V9-04.png": [
+  634257,
+  "fa002f0373994a798da645b19b732738a129d1426877f950890ca7f154dc3a32"
+ ],
+ "source/v7/README.txt": [
+  1805,
+  "60ff315fa7abf751d1be4830adcdb8b3c06461412fadfb3b0291ebf056df5b28"
+ ],
+ "source/v7/board.sh": [
+  928,
+  "083c08b11705832de1ce1fb7bf22f403865524934ca171f4e8134ff2be11ac78"
+ ],
+ "source/v7/build.py": [
+  9249,
+  "2a22a673d42bb06960fa177936aba0e2a9d3e2a880ca8d4972ccfb7f5fd4bf08"
+ ],
+ "source/v7/den": [
+  211,
+  "dc9c877671e1a8899f6b332c995d1c8e001094e3c0a13b675e3858063069fa4a"
+ ],
+ "source/v8/README.txt": [
+  1395,
+  "f480fee734611b61a5118881de6fd645b283d86c19e1cd93ea7d80a6d54f101f"
+ ],
+ "source/v8/build.py": [
+  14976,
+  "3a46a0fe33483f71ba9156e0e093e1380d87f272a512bca7dd4ac4fa6f62db93"
+ ],
+ "source/v8/den": [
+  211,
+  "dc9c877671e1a8899f6b332c995d1c8e001094e3c0a13b675e3858063069fa4a"
+ ],
+ "source/v8/hashes.txt": [
+  388,
+  "1c7256bb635677fba117a680ef9c74328337593191d56da01b6a0222d77e59d0"
+ ],
+ "source/v8/license.txt": [
+  3519,
+  "021a9f55e1d9938486e39c566445c4363c40366ac2aa47d81738f22126e16cf9"
+ ],
+ "source/v8/noise8.py": [
+  198,
+  "8dccb0b58588b7a93316ce127e26aacea5066f744ad17dc50a01ac1db0d51089"
+ ],
+ "source/v8/prepare.py": [
+  951,
+  "e6daeb0b64c2d0d0065a7956a16274f5f7526446acaf2de788491435e9677289"
+ ],
+ "source/v8/render.sh": [
+  118,
+  "dc2416784d4b241c14286e6c9097bc964312de13ccf8487d1cb7912a45d4d377"
+ ],
+ "source/v9/README.txt": [
+  1966,
+  "a975a40d23627ac88056372408b31b70947edcaf3eb354ea686b686c480e1287"
+ ],
+ "source/v9/build.py": [
+  17771,
+  "e7734eb507a6266c9669d511dfcdb86daec87dd03d94dfc6f1bacdbdd3e85960"
+ ],
+ "source/v9/contours.py": [
+  804,
+  "cac377734ee578c450fbdc238650fbebb708c7887330bac3f2bc9ad96ed7f802"
+ ],
+ "source/v9/den": [
+  211,
+  "dc9c877671e1a8899f6b332c995d1c8e001094e3c0a13b675e3858063069fa4a"
+ ],
+ "source/v9/finish.sh": [
+  203,
+  "24146943055b1be1835d8263d8c400234a97060470518a34c921d81cc53b8eb0"
+ ],
+ "source/v9/hashes.txt": [
+  388,
+  "1c7256bb635677fba117a680ef9c74328337593191d56da01b6a0222d77e59d0"
+ ],
+ "source/v9/license.txt": [
+  3519,
+  "021a9f55e1d9938486e39c566445c4363c40366ac2aa47d81738f22126e16cf9"
+ ],
+ "source/v9/noise8.py": [
+  198,
+  "8dccb0b58588b7a93316ce127e26aacea5066f744ad17dc50a01ac1db0d51089"
+ ],
+ "source/v9/prepare.py": [
+  967,
+  "323230cb2e32ad335848dcbc658f4920026a8df12228730bcb2ea7fd27edbd74"
+ ],
+ "source/v9/render.sh": [
+  194,
+  "5032e8ba63a2dadf8abe165f68a9bd23a619f8bdcb857c7197d95dcf67a7b920"
+ ],
+ "production/en.srt": [
+  1218,
+  "ba5448ce6ae11a93c5a8b10d1fdbacfcb6240d9ed20ce05d82b0434030230c48"
+ ],
+ "production/film/cloth6.npy": [
+  1347968,
+  "f8e22206b054e3441b2a1c5997c7769a67eb5e0c0e0adf6a90861b0f5d287590"
+ ],
+ "production/film/film.cube": [
+  970314,
+  "00847c23c2f25527747e3a4262072947d70293446484a46e851bbef788d1e472"
+ ],
+ "production/film/film7.py": [
+  9154,
+  "010164678131d8f4ed4f9838f91cfd4f50e8d386bc2afb1c833321d6c77eeb97"
+ ],
+ "production/film/finish7": [
+  1362,
+  "44cb143fe47d29d1295d27df30f0b3249ef48111678a60f815e649ad3a44f753"
+ ],
+ "production/film/floor7.py": [
+  31426,
+  "b6ba4f3153f9478a2adfff949425efceec3912246cb8867659b072c8be0dce70"
+ ],
+ "production/film/low.py": [
+  9145,
+  "a7250f753acf346693539afc271f84b0ad59b34148c0b144fb97650a493ae67a"
+ ],
+ "production/film/lowrun": [
+  193,
+  "6a5925a3bb038a29ea23e51cbd2cecdd431336c121dbd847a89916ef5c20e966"
+ ],
+ "production/film/pose.json": [
+  303374,
+  "3a2c58842f5d98d17ec5eb83d6738fe836370c7088d4dc7c777976b1664f7bac"
+ ],
+ "production/film/run7": [
+  195,
+  "2f1b5042837020e3d6ffb641fb256e018027174e8be64ae37f0d32d87b3e27e2"
+ ],
+ "production/film/take.npz": [
+  243620,
+  "59bc247f51b090a66a5204186e91d79818d7aa26b9d0abe451fe69ae897bf972"
+ ],
+ "production/film/world7.py": [
+  30982,
+  "527e7caebcc5a485305a2a90f8d001fa03606b2693408e0a4d48596f0b7b88ab"
+ ],
+ "archive/early/caps.py": [
+  1034,
+  "b4ad14152865f7c708724c823fa3fcb3509197bbfbb3d101ec2fc16bb5e1e0ac"
+ ],
+ "archive/early/pov.py": [
+  16694,
+  "88d4b1400a67bf344a3033d2b55217516cfeadb8345eff510cfa8036be658212"
+ ],
+ "archive/early/scene.py": [
+  22601,
+  "cb6d669f58dc43d6047fec80eb8ed0a6da7cc15165b6f88fdab9ff11273ad3b2"
+ ],
+ "archive/early/sub.srt": [
+  345,
+  "e7fe3a3c5d656ea77743f2289a8a4edbc7b6a02cc646eb7abd95c47657d457c2"
+ ],
+ "archive/v3/base.py": [
+  23492,
+  "57f162dcfb8fcd2729402d7d2c5d0cf25fd27c5450b45868442a5b65150a876d"
+ ],
+ "archive/v3/grade.py": [
+  1846,
+  "9508cfcd2091a064e0bb57cd6199311b423f9ec55400a2a317cb28ae2fb239e8"
+ ],
+ "archive/v3/movie.py": [
+  6145,
+  "c1c42053fb4a19efd70cb41a77bd7a51ee1ccc8d477961ef15d014c80ad4640a"
+ ],
+ "archive/v4/ROKOKO-LICENSE.md": [
+  7651,
+  "a5681bf9b05db14d86776930017c647ad9e6e56ff6bbcfdf21e5848288dfaf1b"
+ ],
+ "archive/v4/anim.txt": [
+  482,
+  "a72242ef6acd5b08f031a82bf7fc51eb4ec03a9f3e7d4ca2395deeed82de2d46"
+ ],
+ "archive/v4/base.py": [
+  27229,
+  "75aa6a3a30d4575d2773f94f55d11c7f631192258470749301dc1338bafafcb8"
+ ],
+ "archive/v4/grade.py": [
+  2423,
+  "dfb563d5e0a49bf7af0513f4fb28241e77ac593ddb1b6350570d7527eee1b65e"
+ ],
+ "archive/v4/ibl.txt": [
+  394,
+  "4cb5b7f0a2fe8bc33a88a08cec8d4bcac6155d6e00b2c0557821259bee4fe525"
+ ],
+ "archive/v4/movie.py": [
+  5642,
+  "e3f4b1c7d6ed528d57a6f33c79d280f0e538dd20b232fa172fc3754120c67618"
+ ],
+ "archive/v4/ocio.txt": [
+  465,
+  "20d8ba1560caf6ea44b9480dd0f35d711d20156718d0fdb44783ea172a8103f9"
+ ],
+ "archive/v4/rig/__init__.py": [
+  0,
+  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ ],
+ "archive/v4/rig/core/__init__.py": [
+  0,
+  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ ],
+ "archive/v4/rig/core/retargeting.py": [
+  667,
+  "61d7e4e2dc4e17e6ae484670ea43cea49adcdc8ad6b0c2ff475564be32ec928a"
+ ],
+ "archive/v4/rig/core/utils.py": [
+  8182,
+  "6f39536132e220f367ffc164704429f171c7829680e90626d808c6a5f10cbee7"
+ ],
+ "archive/v4/rig/operators/__init__.py": [
+  0,
+  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ ],
+ "archive/v4/rig/operators/retargeting.py": [
+  22625,
+  "b42feaaf5e7de315127b124f8892cc65379766b2380ae48b2c6bf831a2bd898c"
+ ],
+ "archive/v4/rigging.py": [
+  4025,
+  "cab8841542b76ffee9531470540ee45ed343bb04a0f90df35ec2ba341e8ace90"
+ ],
+ "archive/v5/BVH-LICENSE": [
+  1066,
+  "87df9f11d2a3437c8a1d4af0e1fbdaed76ea81cc57a5f17625a3a5c455d77477"
+ ],
+ "archive/v5/base.py": [
+  26051,
+  "ab8ec508a8000ebabee772db11db0fdf608ee5cd2f043fc658760cc61b470c4b"
+ ],
+ "archive/v5/bvh.py": [
+  6829,
+  "ed879056cf1b50a8265e146c6b80298929fb44034f0584be31cc53e1277b6148"
+ ],
+ "archive/v5/grade.py": [
+  2423,
+  "dfb563d5e0a49bf7af0513f4fb28241e77ac593ddb1b6350570d7527eee1b65e"
+ ],
+ "archive/v5/license.txt": [
+  364,
+  "7cf4da43a6ae6d32f7f7d063fe129a19468af6f4fe7c53b937f83959709fcb50"
+ ],
+ "archive/v5/mocap.py": [
+  577,
+  "deabd86f7650b96d06b4cd7e76d73a1788d52b779d96372873f5a8336a94a101"
+ ],
+ "archive/v5/movie.py": [
+  6623,
+  "fd10766dff56abeebd1f790b32c8ec1ede08e663bf568d268d0d3f2e1184ac8a"
+ ],
+ "archive/v6/base.py": [
+  28752,
+  "5e915330aa4dd56c6f50989b9703a4d628b6350e72ef45ed42bd4c1445fbc717"
+ ],
+ "archive/v6/grade.py": [
+  2473,
+  "0530522bbe98ccfa303c7c5fe20d1c1deb3e7531341aa1049cda8ab21c13b35a"
+ ],
+ "archive/v6/movie.py": [
+  6676,
+  "e74e545a17446a2c2f2fb7ad7fa80b8ccec7a79e00ca87096aede35135565906"
+ ],
+ "archive/v6/sim.py": [
+  839,
+  "ef291e218c21044dc4595812e77b6204a8e9bcc175dba6ff56fccf6a99bbc503"
+ ]
+}

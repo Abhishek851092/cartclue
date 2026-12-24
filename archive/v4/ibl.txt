@@ -1,0 +1,8 @@
+# Filament image-based lighting
+maps=[]
+for env in ['dawn','night']:
+ for file in ['amb/'+env+'/irradiance.hdr']+['ibl/'+env+'/m%d.hdr'%j for j in range(5)]:
+  buf=cv2.imread(file,-1)
+  maps.append(cv2.resize(buf,(512,256))[:,:,::-1].astype('f2').tobytes())
+illum=ctx.texture_array((512,256,12),3,b''.join(maps),dtype='f2')
+illum.filter=(gl.LINEAR,gl.LINEAR);illum.use(6);p['lighting'].value=6

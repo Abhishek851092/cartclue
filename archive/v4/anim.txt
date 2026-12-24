@@ -1,0 +1,12 @@
+import json
+animation=json.load(open('pose.json'))
+def actor(t):
+ b=animation[min(89,max(0,int(round((t-8.5)*24))))]
+ wr=T(.015,0,-1.064)
+ def mat(k):return glm.mat4(*np.array(b[k][2]).T.ravel().tolist())
+ put(torso,wr*mat('Chest'));put(hood,wr*mat('Head'))
+ for i in ['0','1']:
+  a,c,d=[V(wr*glm.vec4(*b[k+i][0],1)) for k in ['Arm','Elbow','Wrist']]
+  seg(upper,a,c);seg(lower,c,d)
+  mm=glm.mat4(glm.mat3(mat('Wrist'+i)))
+  put(glove,T(*d)*mm*R(pi,X)*R(.24 if i=='0' else -.24,Y))

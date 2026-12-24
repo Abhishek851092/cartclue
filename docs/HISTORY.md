@@ -1,0 +1,26 @@
+# What changed and what failed
+
+This is a retrospective from existing project files and creator feedback. Older stages have incomplete source coverage. The initial repository commits import this history together. They are not the original production dates.
+
+| Stage | Evidence and method | Problem or finding | Change to carry forward |
+|---|---|---|---|
+| Early film and 15s hook (V1) | [Early code](../archive/early) and [hook captions](../archive/early/sub.srt) | Creator found the result game-like and rejected static image animation. | Use actual 3D camera, occlusion and depth. Separate a style reference from production assets. |
+| V2 | Prior MP4 recorded in saved files, no isolated V2 source recovered | Realism request persisted. Precise changes are unverified. | Recover the exact file before making a frame-level claim. |
+| V3 | [ModernGL](../archive/v3/movie.py), Poly Haven props and PBR maps, spline camera and post | Procedural limbs and architecture read as game assets. | Avoid uniform repetition. Improve light response and anatomy before grading. |
+| V4 | [Bake script](../archive/v4/rigging.py), Filament cmgen, Rokoko retarget, OCIO AgX | Latest cmgen failed on the host. Compatible 1.56.0 worked. Initial painted trees and square shoulders broke the silhouette. Dark grade lost glove detail. | Precompute lighting, inspect silhouettes and check dark midtones. Retargeted hand keys are not measured mocap. |
+| V5 | [CMU walk mapping](../archive/v5/mocap.py), human scan, Berlin HDR projection | Mask removed for the face experiment. The scan appeared frozen. A brick material leaked onto the signal housing. | Check per-material assignments. Use captured motion only for the approach. Keep separate control of the hand. |
+| V6 | [Local spring simulation](../archive/v6/sim.py), [hand and face](../archive/v6/base.py) | V5 opening retained through 8.5 s. 156 frames rebuilt. Fingers did not curl fully. Sleeve dynamics left the chest rigid. Facial motion was small. | Inspect contact at peak extension. Check glove and cuff alignment and compare the two yellow bands. |
+| 60s story | [Film source](../production/film/film7.py), [timing](../production/en.srt) | Chain insert looked disconnected. The door interaction needed a readable consequence. | Replaced frames 312–376 with a low shot of foot shadows. Added the empty hall, key insert, bell press and repeated knock. Separate master from V7 stills. |
+| V7 face | [Board](../references/v7/V7-Face-Board.png) | Source scan had closed eyes. Hard brow lines, scalp clipping and gaps in hood liner. An AI portrait was excluded after code-only direction. | Added procedural eye surfaces and lining. Fixed camera up vector. Switched to external OIDN because this Blender build lacked integrated denoising. |
+| V8 mask | [Front](../references/v8/Mask-01.png) | Creator wanted the earlier mask back. Bright irises, solid brow shape, visible lid border. | Restored twin canisters and centre vent, exposed eyes for review, used iris maps and noise. Freeze respirator geometry. |
+| V9 face | [Macro](../references/v9/V9-03.png) and [implementation](../source/v9/build.py) | Added spline contours, projected skin UVs and light reflections. Creator still found eyes artificial. | Stop adding detail without an isolated test. Verify geometric continuity, gaze and shading separately. |
+| V10 | Deferred by creator | No work or approval recorded. | Wait for resumption. Keep the same mask. Images first. |
+
+## Specific defects to retain in the regression list
+
+- **Socket discontinuity.** V9 samples a skin projection. The fallback on a missed ray returns a fixed depth and UV. Count misses and visualize their locations before trusting the result. A fallback can hide a broken surface.
+- **Patch topology.** The eye is a bounded surface with a procedural bulge and painted iris. A rotated view can expose a hard edge. A continuous globe and separate translucent cornea remain proposed.
+- **Uniform highlights.** V7/V8 attached bright geometry near the pupils. V9 uses area lights. Compare highlights as the camera moves and check both eyes independently.
+- **Denoising.** A clean image can lose pores and fine hair. Preserve the raw frame and compare crops before selecting a blend. OIDN on this host needed little-endian PFM. The V9 accent uses a 9% raw blend, the other views use 10%.
+- **Unverified success.** Earlier scripts could continue to denoise stale frames after Blender errored. Use a fresh working directory and fail on a nonzero exit. Require newly created outputs.
+- **Under-sampled QC.** A contact sheet shows composition, not exact collision. Inspect adjacent frames for contact, motion and popping. Never assign a 10/10 score as a substitute for approval.
