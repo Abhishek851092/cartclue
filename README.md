@@ -1,8 +1,8 @@
 # Last Human on Earth · Studio
 
-**Current state — V10 still review.** Preserve the twin-filter mask. Await creator feedback before video.
+**Current state — V11 still review.** Preserve the twin-filter mask. Await creator feedback before video.
 
-![V10 frontal look](references/v10/V10-01.png)
+![V11 frontal look](references/v11/V11-01.png)
 
 ## Start here
 

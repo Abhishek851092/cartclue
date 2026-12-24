@@ -431,6 +431,34 @@
   2136162,
   "ad69ca90ade700e895e1c1bbf81ed65172fcca9a56392525c26e7ed058c4e69f"
  ],
+ "private/v11/V11-01.blend": [
+  13726777,
+  "bb34a86a7b55a4e74131dfbdaef8cfac7a9630b48d8d5d5bc42cd71fdfeab41e"
+ ],
+ "private/v11/pass1.png": [
+  358688,
+  "f23c29f276b05e5cfc62b8b5286b5bb931141229d81df80259d8b1a65494972c"
+ ],
+ "private/v11/raw1.png": [
+  1580511,
+  "a2538aa23781b0366f2f7a6bc38b6abf95b6adca487a72b1bae92d47d4d9073d"
+ ],
+ "private/v11/raw2.png": [
+  1792711,
+  "9f9d8f5122d8d533df47efd7319c863a0fafd8e325f9fa2137d9b296168bb5f4"
+ ],
+ "private/v11/raw3.png": [
+  2283195,
+  "4b1e8d77d1888a2f08fbd38ae44a846e01e8df262e3db050ae9497fd3dbedbfd"
+ ],
+ "private/v11/temple-macro.png": [
+  995852,
+  "ad664531b61f3361bb219212fc86888669e696fecac016cf26aa5b94485ac5d0"
+ ],
+ "private/v11/temple.png": [
+  640232,
+  "3728721078acb15b9b7beb622f023a67396459e02a3c39cfaefba73080e9dc2f"
+ ],
  "private/voices/lengths": [
   280,
   "96f9d70cd12496decc05a02b96d1cbbc70640410df6724b3389b36d0d0ad1014"
@@ -523,6 +551,18 @@
   1075345,
   "0a1d9aa21c0e4c424586273e5ec6ff584808893c0779eb6b7b7d5664791d78b0"
  ],
+ "references/v11/V11-01.png": [
+  758329,
+  "0f08fb489fbbf1ad5832828d31bf16b2bfebd3269107dce6a2c59c630b2dd9d3"
+ ],
+ "references/v11/V11-02.png": [
+  931249,
+  "0d24e38428bcc6dd575970192cb1322d828482fcb0925af2c0330033ea9c417a"
+ ],
+ "references/v11/V11-03.png": [
+  988730,
+  "5f5b681c90866ac243be2352e3a9e0a81ffcf502677d0b35585fcdc554ef3330"
+ ],
  "references/v7/V7-Face-01.png": [
   803657,
   "9501095fe94213578ade09e0df29a03b4991aecaea8e766e7107f24875513226"
@@ -598,6 +638,66 @@
  "source/v10/shots.py": [
   2420,
   "c0dfc030b4dc5cb5a41f2ec16c8743daf9cb901c0c90eb89cefaf49f302a22ec"
+ ],
+ "source/v11/Bezier.py": [
+  3408,
+  "3823a20552d7d209349b28b66fc5fa51e7a248b85077fa7cbd677ef89a4c0de4"
+ ],
+ "source/v11/LICENSE-perlin": [
+  1071,
+  "50bd86308a5be6a11d5955f98980fab62e6b4a9b7ebbf57ecfacc3609fd5306d"
+ ],
+ "source/v11/LICENSE0": [
+  1346,
+  "57b13da719ef0394fd49cec738e278542ac5b98792be5bde7cfa41310e1eed73"
+ ],
+ "source/v11/LICENSE1": [
+  35150,
+  "e57f1c320b8cf8798a7d2ff83a6f9e06a33a03585f6e065fea97f1d86db84052"
+ ],
+ "source/v11/README.md": [
+  3646,
+  "e3b5975705ec89e723d34a6806a82ee536287e71403a4f3eae759aee02644f29"
+ ],
+ "source/v11/build.py": [
+  20753,
+  "563c2479c0375333110c399dcd86a1a93f76b460b329e8d53c91248c32760763"
+ ],
+ "source/v11/den": [
+  211,
+  "dc9c877671e1a8899f6b332c995d1c8e001094e3c0a13b675e3858063069fa4a"
+ ],
+ "source/v11/finish.sh": [
+  156,
+  "08440fc2bbbc897bfb92d699a288d7e541ae919069f8cc2d756f2c89aaf1c3c9"
+ ],
+ "source/v11/perlin2d.py": [
+  3574,
+  "b605edd246fabb8b4be172a6bcdda5aff9ce90832d98adddd102200e88f027b1"
+ ],
+ "source/v11/poisson_disc.py": [
+  3666,
+  "d57b6a237fe486c434351c6aa329bf6d7019ecc8a19a0cc87346848742be1a0f"
+ ],
+ "source/v11/prep.py": [
+  2715,
+  "916b1aa4b86069f07759ab2b36a2095d444d6072608c834919b8b0d468196e10"
+ ],
+ "source/v11/shots.py": [
+  3082,
+  "928d23a8a447a89b2c489cb77fc95dc53999c5c1f25b6259384eb9dbc63cf4cf"
+ ],
+ "source/v11/verification.json": [
+  74,
+  "bb963d2bb1f8bfb5395ab6ff5bb3ec50785140fbf40cd7cb7ed9ef55511002cd"
+ ],
+ "source/v11/verify.py": [
+  841,
+  "d7b3c8f28e22bd47886214f036bc1bf1eeaa07a89088a2f75a256fdf03e88faf"
+ ],
+ "source/v11/views23.py": [
+  2736,
+  "711c7023569575e5a1d1656c7e00362fd0f947da0be7cfbe8e954dd207cf1154"
  ],
  "source/v7/README.txt": [
   1805,

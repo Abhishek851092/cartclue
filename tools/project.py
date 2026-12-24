@@ -70,7 +70,7 @@ if __name__=='__main__':
     cli=argparse.ArgumentParser();sub=cli.add_subparsers(dest='cmd',required=True)
     sub.add_parser('verify').add_argument('--full',action='store_true')
     sub.add_parser('index')
-    sub.add_parser('stage').add_argument('target',choices=['v7','v8','v9','v10','film'])
+    sub.add_parser('stage').add_argument('target',choices=['v7','v8','v9','v10','v11','film'])
     r=sub.add_parser('record');r.add_argument('slug');r.add_argument('--status',required=True,choices=['tested','failed','proposed','paused','approved','delivered'])
     for k in ('request','change','evidence','problem','next'):r.add_argument('--'+k,required=True)
     a=cli.parse_args()

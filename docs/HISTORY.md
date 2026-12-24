@@ -30,3 +30,7 @@ This is a retrospective from existing project files and creator feedback. Older 
 The eyes now have spherical backs, inset radial pigment, a transparent corneal cap and a shared fixation point. The skin around each eye is an annular mesh with projected UVs. The transition overlaps the scan and is not welded. The lower wet line is a curve. No fluid solver or optical calibration was used.
 
 The initial macro camera rolled due to a mismatched up axis. The first orbit test exposed a hard circle near the temple because the minimum globe height continued beyond its radius. A tangent extension and smaller cavity resolved the obvious disc. Broad specular reflections made the pupil cloudy. Disabling large glossy lights globally then suppressed the hood rim in the frontal test. Retain rear reflections for the wider shots. Inspect the inner corners and synthetic brow pattern before approving this look.
+
+## V11 • Corner anatomy and brow density
+
+The creator still found V10 eyes artificial. Retain gas mask geometry and compare on the same cameras. The first trial added a pink medial canthus, tear line, curved veins, tapered folds, 1,071 individually placed brow curves and a seeded 4,526 point relief field. The brows had a blocky medial edge and the iris was too amber in the macro. The second trial uses 857 slimmer brow curves with a gradual density falloff, more muted pigment, reduced caruncle height and two small reflecting sources. The lid is still a separate surface and direct lighting cannot reproduce a measured human eye.

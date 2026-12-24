@@ -48,3 +48,9 @@ The early AI-generated portrait is excluded from this code-only pipeline. No syn
 - [SciPy](https://github.com/scipy/scipy/blob/v1.17.0/scipy/interpolate/_cubic.py) 1.17.0 (BSD-3-Clause), installed Python distribution. PchipInterpolator fits each lid to twelve anchors. ndimage.map_coordinates warps iris fibres and gaussian_filter correlates fine roughness. See [preparation](../source/v10/prep.py).
 - [perlin-numpy](https://github.com/pvigier/perlin-numpy) from GitHub file blob 2dde62797260205fdb0c1c05588e9470fd39d6ae. The [module](../source/v10/perlin2d.py) runs locally to generate distinct pigment fields and the skin roughness field. [MIT notice](../source/v10/LICENSE-perlin).
 - Existing assets retain the V9 credits. [Scene notes and attribution](../source/v10/README.md). The legacy iris textures are loaded for compatibility but V10 uses generated pigment.
+
+## V11 • New dependencies run during preparation
+
+- [Bezier.py](https://github.com/torresjrjr/Bezier.py) evaluates the upper and lower lid contours and nine points for each eyebrow strand. [Code](../source/v11/Bezier.py) and [license](../source/v11/LICENSE1).
+- [poisson_disc_sampling](https://github.com/diregoblin/poisson_disc_sampling) places pores and follicle candidates with minimum spacing. [Code](../source/v11/poisson_disc.py) and [license](../source/v11/LICENSE0).
+- Exact source blobs, counts, legacy scan credit and render commands are in [V11 notes](../source/v11/README.md). See [prep.py](../source/v11/prep.py) and [geometry](../source/v11/build.py) for data flow.

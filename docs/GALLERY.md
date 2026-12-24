@@ -40,3 +40,7 @@ The image above samples the original master. See [story beats](STYLE.md) for pre
 [Full mask](../references/v10/V10-01.png) · [Oblique](../references/v10/V10-02.png) · [Eyes](../references/v10/V10-03.png)
 
 Compare the corneal highlights, lid silhouettes near the bridge and skin under the brows at 100%. All views use the same head and fixation target.
+
+## V11 • Inner corners and follicle distribution
+
+[Mask](../references/v11/V11-01.png) · [Oblique](../references/v11/V11-02.png) · [Detail](../references/v11/V11-03.png)
