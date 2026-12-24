@@ -1,5 +1,7 @@
 # Cartclue · Video production studio
 
+**[Cartclue Auto — topic or script to MP4](studio/AUTO.md)** · [Production instructions](skills/auto-video/SKILL.md)
+
 Plan sound, motion and delivery for new projects, or reopen the archived film. Start with [the studio guide](studio/README.md) for 18 editable profiles and independent size and frame-rate settings.
 
 | Task | Open |

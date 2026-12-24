@@ -1,5 +1,7 @@
 # Instructions for future sessions
 
+For Cartclue Auto or a request to turn a topic or script into a finished video, follow skills/auto-video/SKILL.md. A repository tooling request alone does not authorize a new film episode.
+
 For a new project read studio/README.md and skills/video-production/SKILL.md. Use the sound and motion procedures as appropriate. Scope language, style and delivery to each brief. Keep project inputs and drafts under work/. Run python -m unittest discover -s tests and python tools/project.py verify. Protect existing sources and do not publish or push without authorization.
 
 ## Last Human on Earth only
