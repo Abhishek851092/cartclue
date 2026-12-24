@@ -1,6 +1,6 @@
 # Review protocol
 
-## V10 candidate tests · paused
+## V10 review tests · see history for actual tests
 
 Keep camera, crop, gas mask, light, seed and denoise weight identical across each comparison. Save A, B and ungraded files. Move to the next change only after reviewing the previous change. These are hypotheses, not completed results.
 

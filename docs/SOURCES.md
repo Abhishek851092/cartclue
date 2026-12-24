@@ -42,3 +42,9 @@ Search by exact name if an older export is needed. The earliest exports were not
 | Earlier source deliveries | V7-Face-Blender.zip, Mask-Source.zip and V9-Source.zip |
 
 The early AI-generated portrait is excluded from this code-only pipeline. No synthetic stand-in is recorded as captured human performance.
+
+## V10 • Additional repositories executed
+
+- [SciPy](https://github.com/scipy/scipy/blob/v1.17.0/scipy/interpolate/_cubic.py) 1.17.0 (BSD-3-Clause), installed Python distribution. PchipInterpolator fits each lid to twelve anchors. ndimage.map_coordinates warps iris fibres and gaussian_filter correlates fine roughness. See [preparation](../source/v10/prep.py).
+- [perlin-numpy](https://github.com/pvigier/perlin-numpy) from GitHub file blob 2dde62797260205fdb0c1c05588e9470fd39d6ae. The [module](../source/v10/perlin2d.py) runs locally to generate distinct pigment fields and the skin roughness field. [MIT notice](../source/v10/LICENSE-perlin).
+- Existing assets retain the V9 credits. [Scene notes and attribution](../source/v10/README.md). The legacy iris textures are loaded for compatibility but V10 uses generated pigment.

@@ -2,7 +2,7 @@
 
 Read README.md, log/STATUS.md and skills/last-human/SKILL.md at the start of work in this project. Read the latest dated journal entries and git log. New creator instructions take precedence over this snapshot. Respond to the creator in direct Hinglish. Write the film in natural US English.
 
-1. Check whether the request is research, docs, stills, animation or review. Limit output to the requested medium. V10 is paused. When resumed, start with code-only stills, preserve the mask, and wait for explicit direction before video.
+1. Check whether the request is research, docs, stills, animation or review. Limit output to the requested medium. V10 still studies are active. Continue with code-only stills, preserve the mask, and wait for explicit direction before video.
 2. Keep original versions intact. Work under work/ and copy successful, self-contained source into source/<version> and PNGs into references/<version>. Never edit earlier previews to simulate new geometry.
 3. Use the journal command in docs/RUNBOOK.md for each substantive experiment, including failed or interrupted runs. Record actual evidence, direct creator feedback, limitations and next action. Record executed dependencies separately from candidates. Preserve mistakes even after fixing them.
 4. Update log/STATUS.md and docs/HISTORY.md. Refresh the review gallery and source register when applicable. If a tracked or private input changed, inspect the diff and refresh checks/files.json only from the full archive. Run verification. Stage intended paths by name and commit project changes locally. Save an updated archive when handing off work. Report what actually persisted.

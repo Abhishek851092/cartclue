@@ -24,3 +24,9 @@ This is a retrospective from existing project files and creator feedback. Older 
 - **Denoising.** A clean image can lose pores and fine hair. Preserve the raw frame and compare crops before selecting a blend. OIDN on this host needed little-endian PFM. The V9 accent uses a 9% raw blend, the other views use 10%.
 - **Unverified success.** Earlier scripts could continue to denoise stale frames after Blender errored. Use a fresh working directory and fail on a nonzero exit. Require newly created outputs.
 - **Under-sampled QC.** A contact sheet shows composition, not exact collision. Inspect adjacent frames for contact, motion and popping. Never assign a 10/10 score as a substitute for approval.
+
+## V10 • Stills only
+
+The eyes now have spherical backs, inset radial pigment, a transparent corneal cap and a shared fixation point. The skin around each eye is an annular mesh with projected UVs. The transition overlaps the scan and is not welded. The lower wet line is a curve. No fluid solver or optical calibration was used.
+
+The initial macro camera rolled due to a mismatched up axis. The first orbit test exposed a hard circle near the temple because the minimum globe height continued beyond its radius. A tangent extension and smaller cavity resolved the obvious disc. Broad specular reflections made the pupil cloudy. Disabling large glossy lights globally then suppressed the hood rim in the frontal test. Retain rear reflections for the wider shots. Inspect the inner corners and synthetic brow pattern before approving this look.

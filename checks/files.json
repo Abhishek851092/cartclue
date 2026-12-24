@@ -407,6 +407,30 @@
   796302,
   "6993d031bea4cc238e2abbd4fc52ec2b23f485ffef15beac9c3a61f6b6aeb33e"
  ],
+ "private/v10/V10-01.blend": [
+  13610172,
+  "1c9304849cb008ea2f3cfdf0935f4ad2f28cce2340e6e68d30274227c94012ac"
+ ],
+ "private/v10/failed-ring.png": [
+  444542,
+  "d584e8399516bcc5fdd612c2c94de63a7142c8e3867b3dc453edfa7ed8a5f265"
+ ],
+ "private/v10/flat-light.png": [
+  570194,
+  "ee862f5aaeb7880cf6f8b5d9c6d2720625aae6177f2e6c4673fc1c846f75ccc6"
+ ],
+ "private/v10/raw1.png": [
+  1582698,
+  "75bf35412d987361b78e967198a5aadb560260d9cb0b0c6fe40035a2dd402dfe"
+ ],
+ "private/v10/raw2.png": [
+  1780232,
+  "b178035e635327b46de171eca50eafc46a0fd4637b012e9006c7760e9811441a"
+ ],
+ "private/v10/raw3.png": [
+  2136162,
+  "ad69ca90ade700e895e1c1bbf81ed65172fcca9a56392525c26e7ed058c4e69f"
+ ],
  "private/voices/lengths": [
   280,
   "96f9d70cd12496decc05a02b96d1cbbc70640410df6724b3389b36d0d0ad1014"
@@ -487,6 +511,18 @@
   98286,
   "626aaa5785440fae5e81df2f31ca010ffde770819601a71801927485123e75ce"
  ],
+ "references/v10/V10-01.png": [
+  694804,
+  "fb1a529e21a6a016820005fdcde6b9df19cd2ef0769efde31315329d2ba66865"
+ ],
+ "references/v10/V10-02.png": [
+  895670,
+  "bc8125b81ea32943e9f75bafb121b737416c840b4fc9e343a848cba5c03d7070"
+ ],
+ "references/v10/V10-03.png": [
+  1075345,
+  "0a1d9aa21c0e4c424586273e5ec6ff584808893c0779eb6b7b7d5664791d78b0"
+ ],
  "references/v7/V7-Face-01.png": [
   803657,
   "9501095fe94213578ade09e0df29a03b4991aecaea8e766e7107f24875513226"
@@ -530,6 +566,38 @@
  "references/v9/V9-04.png": [
   634257,
   "fa002f0373994a798da645b19b732738a129d1426877f950890ca7f154dc3a32"
+ ],
+ "source/v10/LICENSE-perlin": [
+  1071,
+  "50bd86308a5be6a11d5955f98980fab62e6b4a9b7ebbf57ecfacc3609fd5306d"
+ ],
+ "source/v10/README.md": [
+  1708,
+  "9386dec865097702ca211ab1cdb4f55027c83b045a02bbd4e65b2b933f648c3c"
+ ],
+ "source/v10/build.py": [
+  19313,
+  "af716c41e36e577aef366533fef720727a18760d52fee2a8c4cf899b5549d1bd"
+ ],
+ "source/v10/den": [
+  211,
+  "dc9c877671e1a8899f6b332c995d1c8e001094e3c0a13b675e3858063069fa4a"
+ ],
+ "source/v10/finish.sh": [
+  156,
+  "435dc4a2b6df68affd21e881cbc7a92c4fe95e88f7f9c52817f28a505224634d"
+ ],
+ "source/v10/perlin2d.py": [
+  3574,
+  "b605edd246fabb8b4be172a6bcdda5aff9ce90832d98adddd102200e88f027b1"
+ ],
+ "source/v10/prep.py": [
+  1175,
+  "eba1a51dbd27fede4f9c795f811d39ee7e610809bc28d94b1d0fc36deef0cbe5"
+ ],
+ "source/v10/shots.py": [
+  2420,
+  "c0dfc030b4dc5cb5a41f2ec16c8743daf9cb901c0c90eb89cefaf49f302a22ec"
  ],
  "source/v7/README.txt": [
   1805,

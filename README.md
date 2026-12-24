@@ -1,8 +1,8 @@
 # Last Human on Earth · Studio
 
-**Current state — V9 stills delivered. V10 is on hold.** The creator found the eyes artificial. Keep the V8 twin-filter mask. Wait for the creator to resume the next face study. A request to organize this repo does not authorize rendering.
+**Current state — V10 still review.** Preserve the twin-filter mask. Await creator feedback before video.
 
-![V9 frontal look](references/v9/V9-01.png)
+![V10 frontal look](references/v10/V10-01.png)
 
 ## Start here
 

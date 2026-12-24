@@ -34,3 +34,9 @@ This light test puts warm light on the bridge of the nose. It is useful for mood
 ![frames at five-second intervals](../references/film/story.jpg)
 
 The image above samples the original master. See [story beats](STYLE.md) for precise timing.
+
+## V10 • Same visitor, three camera positions
+
+[Full mask](../references/v10/V10-01.png) · [Oblique](../references/v10/V10-02.png) · [Eyes](../references/v10/V10-03.png)
+
+Compare the corneal highlights, lid silhouettes near the bridge and skin under the brows at 100%. All views use the same head and fixation target.
