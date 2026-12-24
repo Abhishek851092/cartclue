@@ -4,6 +4,8 @@ Run commands from the extracted repository root. The tested host uses Linux, Pyt
 
 ## Restore and inspect
 
+For GitHub use the [branch restoration instructions](RESTORE.md). The notes below describe standalone handoff ZIPs.
+
 1. Keep the complete ZIP private. Extract it including the hidden .git directory. Run `git status --short` and `git log --oneline`. No push remote is configured.
 2. Run `python tools/project.py verify` for tracked content. Use `python tools/project.py verify --full` to verify private inputs, film frame counts, audio duration and glTF links as well. [Scene report](../checks/scenes.json) records the imported Blender files. Recheck after scene edits with `blender -b -t 3 --disable-autoexec --python-exit-code 1 -P tools/inspect_blender.py`.
 3. Open private/scenes/V9-01.blend through V9-04.blend. The embedded material inputs travel with these scenes. The offline external denoiser and final blend are separate from the Blender render.
@@ -11,7 +13,7 @@ Run commands from the extracted repository root. The tested host uses Linux, Pyt
 
 ## Stage a copy without rendering
 
-Run `python tools/project.py stage v9` or use v7, v8 or film. The tool copies the necessary private inputs into work/ and refuses to overwrite an existing workspace. Use work/v9 for stills and work/feature/film for the film. The historical snapshots under archive/ are references, with some original path and dependency assumptions. The V4 adapter omits UI and preferences handling. No automatic download of plugins occurs.
+Run `python tools/project.py stage v11` or use v7, v8, v9, v10 or film. The tool copies the necessary private inputs into work/ and refuses to overwrite an existing workspace. Use work/v11 for current stills and work/feature/film for the film. The historical snapshots under archive/ are references, with some original path and dependency assumptions. The V4 adapter omits UI and preferences handling. No automatic download of plugins occurs.
 
 ## Still build after authorization
 

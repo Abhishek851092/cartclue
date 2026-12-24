@@ -31,7 +31,7 @@ These entries describe the production history. A library, a dataset, a model and
 
 ## Earlier deliverables in the creator's saved files
 
-Search by exact name if an older export is needed. The earliest exports were not available as local masters during this import. Workspaces may contain earlier variants with similar names.
+Search by exact name if an older export is needed. Six earlier videos were recovered in the repository update. See the [restore guide](RESTORE.md) and [V5 credits](../references/film/Last-Human-V5-Credits.txt). Workspaces may contain earlier variants with similar names.
 
 | Stage | Saved filename |
 |---|---|

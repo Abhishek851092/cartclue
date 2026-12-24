@@ -3,3 +3,4 @@ trimesh==5.2.6
 opensimplex==0.4.5.1
 pyfastnoiselite==0.0.7
 geomdl==5.5.1
+scipy==1.17.0

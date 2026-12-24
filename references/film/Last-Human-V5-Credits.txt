@@ -1,0 +1,23 @@
+Last Human on Earth | 15-second CGI short, V5
+
+Credits for the video description
+
+“Infinite, 3D Head Scan” by Lee Perry-Smith, based on work at www.triplegangers.com. Licensed under Creative Commons Attribution 3.0 Unported, https://creativecommons.org/licenses/by/3.0/. The scan was scaled, fitted to a hood, shaded, animated and relit for this fictional character.
+https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/LeePerrySmith
+
+Walking motion from the Carnegie Mellon University Graphics Lab Motion Capture Database, mocap.cs.cmu.edu, funded by NSF EIA-0196217. BVH conversion by Bruce Hahne. The approach uses an excerpt of 07_01 blended with a separately animated knocking action.
+https://github.com/una-dinosauria/cmu-mocap/blob/master/data/007/07_01.bvh
+
+Potsdamer Platz by Greg Zaal, Poly Haven (CC0), used for city projection and lighting. Additional props and surface textures from Poly Haven.
+https://polyhaven.com/a/potsdamer_platz
+
+Fictional events. CGI visuals and synthetic English narration.
+
+Production notes
+The head mesh, skin texture and normal map came from the Three.js examples. The head moves as a unit without facial performance capture. The walking motion was parsed with bvh-python and mapped onto the shoulders, arms and torso. The lower body remains outside the shot. The exterior uses a projected HDR environment with 3D foreground geometry, lighting, weather and a tracked camera.
+https://github.com/20tab/bvh-python
+https://github.com/pmndrs/drei-assets/blob/master/hdri/potsdamer_platz_1k.hdr
+https://github.com/pmndrs/three-stdlib/blob/main/src/objects/GroundProjectedEnv.ts
+https://github.com/google/filament
+https://github.com/Rokoko/rokoko-studio-live-blender
+https://github.com/AcademySoftwareFoundation/OpenColorIO

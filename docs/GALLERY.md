@@ -2,7 +2,7 @@
 
 The following are actual saved renders. They illustrate the history of the design. None is marked as an approved final face.
 
-## V9 · current review baseline
+## V9 · earlier review baseline
 
 | Frontal | Three-quarter |
 |---|---|

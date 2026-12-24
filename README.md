@@ -6,6 +6,8 @@
 
 ## Start here
 
+**[Restore scenes and all eight original videos](docs/RESTORE.md)** · [V11 source](source/v11/) · [Eye detail](references/v11/V11-03.png) · [Angle](references/v11/V11-02.png)
+
 | Goal | Open |
 |---|---|
 | Continue from the last conversation | [Current handoff](log/STATUS.md) and [working agreement](AGENTS.md) |
@@ -21,9 +23,9 @@ The 60-second film and the later still studies are separate branches of the crea
 
 ## Two ways to use this archive
 
-The **full workspace** includes Git history and an ignored `private/` folder with original renders, Blender scenes and local inputs. Open `private/scenes/V9-03.blend` to inspect the close-up. Watch `private/masters/Last-Human-on-Earth-60s.mp4` for story continuity.
+The **full workspace** includes Git history and an ignored `private/` folder with original renders, Blender scenes and local inputs. Open `private/v11/V11-01.blend` to inspect the base before applying the V11 shot scripts. Watch `private/masters/Last-Human-on-Earth-60s.mp4` for story continuity.
 
-The **source edition** includes the tracked files, historical code, tests, references and Git history. A fresh clone omits private inputs. The V9 preparation script can fetch its inputs separately. The film needs the full workspace.
+The **source edition** includes the tracked files, historical code, tests, references and Git history. A fresh checkout of main leaves binary inputs on production-assets. Follow the restore guide above. The V9 preparation script can fetch its inputs separately. The film needs the full workspace.
 
 From the extracted root, run `python tools/project.py verify`. With FFprobe installed, run `python tools/project.py verify --full` on the full copy. See [runbook](docs/RUNBOOK.md) before working on a new version.
 
