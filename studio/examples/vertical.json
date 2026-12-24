@@ -1,0 +1,124 @@
+{
+  "profile": "short",
+  "size": [
+    1080,
+    1920
+  ],
+  "fps": "30",
+  "frames": 180,
+  "audio": true,
+  "target_lufs": -14,
+  "max_dbtp": -1.5,
+  "sound_direction": "Open on intelligible action, protect the first syllable",
+  "motion_direction": "Show the payoff early and match the loop boundary",
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 36,
+      "action": "Show the jammed latch"
+    },
+    {
+      "id": "S02",
+      "start": 36,
+      "end": 120,
+      "action": "Let the viewer see the release"
+    },
+    {
+      "id": "S03",
+      "start": 120,
+      "end": 180,
+      "action": "Hold the result and match the opening crop"
+    }
+  ],
+  "cues": [
+    {
+      "id": "C01",
+      "bus": "AMB",
+      "start": 0,
+      "end": 180,
+      "offset_ms": 0,
+      "note": "Low workshop bed"
+    },
+    {
+      "id": "C02",
+      "bus": "FOLEY",
+      "start": 60,
+      "end": 79,
+      "offset_ms": 0,
+      "note": "Latch contact at frame 60"
+    },
+    {
+      "id": "C03",
+      "bus": "VO",
+      "start": 85,
+      "end": 151,
+      "offset_ms": 0,
+      "note": "Explain the fix in one clause"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "Latch.rotation_z",
+      "unit": "deg",
+      "keys": [
+        [
+          0,
+          0,
+          "hold"
+        ],
+        [
+          48,
+          0,
+          "accelerate"
+        ],
+        [
+          60,
+          38,
+          "settle"
+        ],
+        [
+          69,
+          34,
+          "hold"
+        ],
+        [
+          149,
+          34,
+          "smooth"
+        ],
+        [
+          179,
+          0,
+          "hold"
+        ]
+      ]
+    },
+    {
+      "id": "Camera.location_y",
+      "unit": "m",
+      "keys": [
+        [
+          0,
+          0,
+          "smooth"
+        ],
+        [
+          54,
+          0.18,
+          "hold"
+        ],
+        [
+          149,
+          0.18,
+          "smooth"
+        ],
+        [
+          179,
+          0,
+          "hold"
+        ]
+      ]
+    }
+  ]
+}

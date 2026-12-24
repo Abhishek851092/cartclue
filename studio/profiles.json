@@ -1,0 +1,20 @@
+{
+  "cinematic": ["wide","24",-16,"Follow the point of view, preserve room tone across cuts","Move on a decision and settle on the consequence"],
+  "horror": ["wide","24",-16,"Establish the room before breaking its pattern with one clue","Hold the empty frame until the audience searches it"],
+  "short": ["vertical","30",-14,"Open on intelligible action, protect the first syllable","Show the payoff early and match the loop boundary"],
+  "explainer": ["wide","30",-16,"Keep terms clean and use sound only for meaningful changes","Reveal a single relation per phrase and hold the result"],
+  "tutorial": ["wide","30",-16,"Keep actual interface feedback under the instruction","Pause the cursor before a click and hold the resulting state"],
+  "podcast": ["wide","30",-16,"Match speaker level and room tone, keep natural breaths","Hold through reactions and cut at a change of thought"],
+  "interview": ["wide","25",-16,"Check mic phase and bridge edits with room tone","Respect eye lines and cut to relevant evidence"],
+  "documentary": ["wide","25",-16,"Use accurate location sound and log archive rights","Orient before close detail and label reconstructions"],
+  "vlog": ["wide","30",-15,"Control wind and preserve a sense of place","Keep walk direction consistent across cuts"],
+  "product": ["portrait","30",-14,"Match material and weight, leave the offer clear","Use a motivated reveal and land on a readable product"],
+  "gaming": ["wide","60",-14,"Separate chat from game and protect key gameplay cues","Track the event without covering the HUD"],
+  "sports": ["wide","60",-15,"Retain crowd perspective and contact timing","Follow the action and mark slow motion clearly"],
+  "animation": ["wide","24",-16,"Spot voice poses, contacts and secondary foley","Block silhouettes, then arcs, overlap and contact locks"],
+  "mythology": ["wide","24",-16,"Respect spoken names and the scale of the space","Establish geography and keep symbolic gestures readable"],
+  "music-visual": ["vertical","30",null,"Keep the supplied licensed master intact or work silently","Use approved markers and vary scale between sections"],
+  "ambient": ["wide","24",null,"Check the noise floor and loop seam, retain intentional quiet","Use slow independent layers with continuous endpoints"],
+  "silent": ["square","30",null,"No audio stream","Make the story legible without sound"],
+  "custom": ["wide","30",null,"Set a mix brief for the destination","Specify the focal action and intended viewing distance"]
+}

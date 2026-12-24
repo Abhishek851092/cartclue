@@ -1,5 +1,9 @@
 # Instructions for future sessions
 
+For a new project read studio/README.md and skills/video-production/SKILL.md. Use the sound and motion procedures as appropriate. Scope language, style and delivery to each brief. Keep project inputs and drafts under work/. Run python -m unittest discover -s tests and python tools/project.py verify. Protect existing sources and do not publish or push without authorization.
+
+## Last Human on Earth only
+
 Read README.md, log/STATUS.md and skills/last-human/SKILL.md at the start of work in this project. Read the latest dated journal entries and git log. New creator instructions take precedence over this snapshot. Respond to the creator in direct Hinglish. Write the film in natural US English.
 
 1. Check whether the request is research, docs, stills, animation or review. Limit output to the requested medium. V11 still studies are active. Continue with code-only stills, preserve the mask, and wait for explicit direction before video.

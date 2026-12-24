@@ -35,3 +35,7 @@ The initial macro camera rolled due to a mismatched up axis. The first orbit tes
 ## V11 • Corner anatomy and brow density
 
 The creator still found V10 eyes artificial. Retain gas mask geometry and compare on the same cameras. The first trial added a pink medial canthus, tear line, curved veins, tapered folds, 1,071 individually placed brow curves and a seeded 4,526 point relief field. The brows had a blocky medial edge and the iris was too amber in the macro. The second trial uses 857 slimmer brow curves with a gradual density falloff, more muted pigment, reduced caruncle height and two small reflecting sources. The lid is still a separate surface and direct lighting cannot reproduce a measured human eye.
+
+## Studio infrastructure
+
+Separated project type from aspect ratio and rate. Replaced film-only assumptions for new projects with selectable briefs, cue sheets, motion controllers and [measured QC](../studio/QC.md). Keep historical scripts unchanged for reproduction.

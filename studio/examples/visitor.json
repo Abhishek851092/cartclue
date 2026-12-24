@@ -1,0 +1,161 @@
+{
+  "profile": "horror",
+  "size": [
+    1280,
+    720
+  ],
+  "fps": "24",
+  "frames": 1440,
+  "audio": true,
+  "target_lufs": -14,
+  "max_dbtp": -1.5,
+  "sound_direction": "Establish the room before breaking its pattern with one clue",
+  "motion_direction": "Hold the empty frame until the audience searches it",
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 120,
+      "action": "Street"
+    },
+    {
+      "id": "S02",
+      "start": 120,
+      "end": 192,
+      "action": "Radio"
+    },
+    {
+      "id": "S03",
+      "start": 192,
+      "end": 312,
+      "action": "Doorbell and approach"
+    },
+    {
+      "id": "S04",
+      "start": 312,
+      "end": 377,
+      "action": "Foot shadows"
+    },
+    {
+      "id": "S05",
+      "start": 377,
+      "end": 456,
+      "action": "Peephole"
+    },
+    {
+      "id": "S06",
+      "start": 456,
+      "end": 600,
+      "action": "Feed"
+    },
+    {
+      "id": "S07",
+      "start": 600,
+      "end": 744,
+      "action": "Sleeve"
+    },
+    {
+      "id": "S08",
+      "start": 744,
+      "end": 900,
+      "action": "Decision"
+    },
+    {
+      "id": "S09",
+      "start": 900,
+      "end": 1071,
+      "action": "Open door"
+    },
+    {
+      "id": "S10",
+      "start": 1071,
+      "end": 1128,
+      "action": "Key"
+    },
+    {
+      "id": "S11",
+      "start": 1128,
+      "end": 1224,
+      "action": "Button"
+    },
+    {
+      "id": "S12",
+      "start": 1224,
+      "end": 1320,
+      "action": "Answer"
+    },
+    {
+      "id": "S13",
+      "start": 1320,
+      "end": 1440,
+      "action": "Repeat and cut"
+    }
+  ],
+  "cues": [
+    {
+      "id": "C01",
+      "bus": "FX",
+      "start": 192,
+      "end": 224,
+      "offset_ms": 30,
+      "note": "Doorbell"
+    },
+    {
+      "id": "C02",
+      "bus": "FOLEY",
+      "start": 316,
+      "end": 322,
+      "offset_ms": 13.333,
+      "note": "Knock 1"
+    },
+    {
+      "id": "C03",
+      "bus": "FOLEY",
+      "start": 322,
+      "end": 333,
+      "offset_ms": 23.333,
+      "note": "Knock 2"
+    },
+    {
+      "id": "C04",
+      "bus": "FOLEY",
+      "start": 346,
+      "end": 367,
+      "offset_ms": 3.333,
+      "note": "Knock 3"
+    },
+    {
+      "id": "C05",
+      "bus": "FX",
+      "start": 1200,
+      "end": 1224,
+      "offset_ms": 20,
+      "note": "Second bell"
+    },
+    {
+      "id": "C06",
+      "bus": "FOLEY",
+      "start": 1344,
+      "end": 1350,
+      "offset_ms": 0,
+      "note": "Repeat 1"
+    },
+    {
+      "id": "C07",
+      "bus": "FOLEY",
+      "start": 1350,
+      "end": 1360,
+      "offset_ms": 10,
+      "note": "Repeat 2"
+    },
+    {
+      "id": "C08",
+      "bus": "FOLEY",
+      "start": 1373,
+      "end": 1390,
+      "offset_ms": 31.667,
+      "note": "Repeat 3"
+    }
+  ],
+  "tracks": []
+}

@@ -17,9 +17,9 @@ def verify(full):
     actual=inventory()
     errors=[k for k,v in required.items() if actual.get(k)!=v]
     errors.extend(k for k in actual if k not in saved and (full or not k.startswith('private/')))
-    for p in [*Path('tools').glob('*.py'),*Path('source').rglob('*.py'),*Path('production').rglob('*.py')]:
+    for p in [*Path('tests').glob('*.py'),*Path('tools').glob('*.py'),*Path('source').rglob('*.py'),*Path('production').rglob('*.py')]:
         compile(p.read_bytes(),str(p),'exec')
-    for p in [Path('README.md'),Path('AGENTS.md'),*Path('docs').glob('*.md'),*Path('skills').rglob('*.md')]:
+    for p in [*Path('studio').rglob('*.md'),Path('README.md'),Path('AGENTS.md'),*Path('docs').glob('*.md'),*Path('skills').rglob('*.md')]:
         for s in re.findall(r'\]\(([^)]+)\)',p.read_text()):
             if not s.startswith(('https:','http:','#')) and not (p.parent/s.split('#')[0]).exists():errors.append(f'{p} -> {s}')
     if full:
@@ -62,7 +62,7 @@ def record(a):
         return x.strip() or sys.exit('Empty journal field')
     p=folder/name
     with p.open('x') as file:
-        print('#',a.slug,'\n\n'+now.isoformat(),'·',a.status,file=file)
+        print('# '+a.slug+'\n\n'+now.isoformat(),'·',a.status,file=file)
         for k in ('request','change','evidence','problem','next'):
             print('\n## '+k.title()+'\n\n'+val(getattr(a,k)),file=file)
     print(p)

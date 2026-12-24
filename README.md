@@ -1,10 +1,28 @@
-# Last Human on Earth · Studio
+# Cartclue · Video production studio
+
+Plan sound, motion and delivery for new projects, or reopen the archived film. Start with [the studio guide](studio/README.md) for 18 editable profiles and independent size and frame-rate settings.
+
+| Task | Open |
+|---|---|
+| New brief and shot timeline | [Production workflow](skills/video-production/SKILL.md) · [Profiles](studio/profiles.json) |
+| Dialogue, foley, ambience and mix | [Sound design](studio/SOUND.md) · [Mix tool](tools/mix.py) |
+| Acting, camera, UI and Blender controllers | [Motion direction](studio/MOTION.md) · [Blender importer](tools/motion_blender.py) |
+| Examples | [Vertical short](studio/examples/vertical.json) · [Square explainer](studio/examples/explainer.json) · [60-second film](studio/examples/visitor.json) |
+| Verify an existing video | [QC results](studio/QC.md) · [Media checker](tools/media_check.py) |
+
+```bash
+python tools/studio.py list
+python tools/studio.py init short 30 work/my-cut/plan.json
+python tools/studio.py export studio/examples/vertical.json work/example-v1
+```
+
+## Last Human on Earth · Archived production
 
 **Current state — V11 still review.** Preserve the twin-filter mask. Await creator feedback before video.
 
 ![V11 frontal look](references/v11/V11-01.png)
 
-## Start here
+### Film navigation
 
 **[Restore scenes and all eight original videos](docs/RESTORE.md)** · [V11 source](source/v11/) · [Eye detail](references/v11/V11-03.png) · [Angle](references/v11/V11-02.png)
 
@@ -21,7 +39,7 @@
 
 The 60-second film and the later still studies are separate branches of the creative work. The film uses its earlier visitor. The later mask has never been animated in that film. No final face has creator approval.
 
-## Two ways to use this archive
+### Two ways to use this archive
 
 The **full workspace** includes Git history and an ignored `private/` folder with original renders, Blender scenes and local inputs. Open `private/v11/V11-01.blend` to inspect the base before applying the V11 shot scripts. Watch `private/masters/Last-Human-on-Earth-60s.mp4` for story continuity.
 

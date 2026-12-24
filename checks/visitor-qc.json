@@ -1,0 +1,26 @@
+{
+  "file": "Last-Human-on-Earth-60s.mp4",
+  "warnings": [
+    "Review detected holds or black intervals"
+  ],
+  "size": [
+    1280,
+    720
+  ],
+  "fps": "24",
+  "frames": "1440",
+  "duration": "60.000000",
+  "freeze_starts_s": [],
+  "black_starts_s": [
+    17.083333,
+    17.708333,
+    59.458333
+  ],
+  "channels": 2,
+  "sample_rate": 48000,
+  "lufs": -13.8,
+  "lra_lu": 8.6,
+  "dbtp": -1.6,
+  "audio_minus_video_start_time_ms": 0.0,
+  "audio_minus_video_duration_ms": 0.0
+}

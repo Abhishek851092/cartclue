@@ -1,0 +1,80 @@
+{
+  "profile": "explainer",
+  "size": [
+    1080,
+    1080
+  ],
+  "fps": "30000/1001",
+  "frames": 240,
+  "audio": true,
+  "target_lufs": -16,
+  "max_dbtp": -1.5,
+  "sound_direction": "Keep terms clean and use sound only for meaningful changes",
+  "motion_direction": "Reveal a single relation per phrase and hold the result",
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 67,
+      "action": "State the question"
+    },
+    {
+      "id": "S02",
+      "start": 67,
+      "end": 179,
+      "action": "Move the marker across the chart"
+    },
+    {
+      "id": "S03",
+      "start": 179,
+      "end": 240,
+      "action": "Leave the comparison readable"
+    }
+  ],
+  "cues": [
+    {
+      "id": "C01",
+      "bus": "VO",
+      "start": 4,
+      "end": 164,
+      "offset_ms": 0,
+      "note": "Read both values"
+    },
+    {
+      "id": "C02",
+      "bus": "UI",
+      "start": 123,
+      "end": 135,
+      "offset_ms": 0,
+      "note": "Soft click at marker arrival"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "Marker.location_x",
+      "unit": "m",
+      "keys": [
+        [
+          0,
+          -0.5,
+          "hold"
+        ],
+        [
+          67,
+          -0.5,
+          "smooth"
+        ],
+        [
+          123,
+          0.5,
+          "hold"
+        ],
+        [
+          239,
+          0.5,
+          "hold"
+        ]
+      ]
+    }
+  ]
+}
